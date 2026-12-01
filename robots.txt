@@ -1,4 +1,7 @@
 User-agent: *
-Allow: /
+Disallow:
+
+User-agent: Google-adstxt
+Disallow:
 
 Sitemap: https://dotabata21.github.io/sitemap.xml
